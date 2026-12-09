@@ -22,10 +22,6 @@
 </head>
 <body class="min-h-screen flex flex-col text-ink font-body antialiased">
 
-<div id="demo-banner" class="demo-stripe text-center text-xs sm:text-[13px] font-semibold px-4 py-1.5">
-    <span class="bg-[#F6EBD6] px-2 py-0.5 rounded-sm"><span class="sm:hidden">Versi progres. Data masih data uji.</span><span class="hidden sm:inline">Landing page versi progres Kelompok 16. Data produk dan nomor WhatsApp masih data uji.</span></span>
-</div>
-
 <nav id="main-nav" class="sticky top-0 z-50 bg-paper/85 backdrop-blur-md border-b border-rule transition-shadow duration-300">
     <div class="max-w-container-max mx-auto px-gutter h-[68px] flex items-center justify-between gap-6">
         <a id="nav-logo" href="index.html" class="flex items-center gap-3 text-ink group">
@@ -107,7 +103,17 @@
 
                 <div class="prose-calung mt-6 text-ink-soft"><p>Set lengkap dengan perlengkapannya, tinggal dimainkan.</p><ul><li>Harga langsung ke pemakai Rp 850.000. Harga untuk dijual kembali (pedagang) Rp 750.000.</li><li>Nada dicek satu per satu memakai tuner.</li></ul></div>
 
-                <div class="mt-8">
+                <div class="mt-8 border border-rule rounded-[3px] bg-tint" style="padding:1.25rem">
+                    <p class="eyebrow mb-3">Cara pesan dan pengiriman</p>
+                    <ol class="text-sm text-ink-soft leading-relaxed" style="list-style:decimal;padding-left:1.25rem;display:grid;gap:.4rem">
+                        <li>Klik tombol WhatsApp di bawah, lalu sebutkan jumlah dan kebutuhan nada.</li>
+                        <li>Harga dan waktu pengerjaan dikonfirmasi lewat chat. Karena dibuat sesuai pesanan, uang muka 50% diusulkan sebelum pengerjaan dimulai.</li>
+                        <li>Barang dapat diambil langsung di bengkel, diserahkan lewat pedagang, atau dikirim dengan jasa kargo (pembeli luar Pulau Jawa). Bilah dibungkus berlapis agar tidak retak.</li>
+                    </ol>
+                    <p class="mt-3 text-xs text-muted leading-relaxed">Harga di halaman ini belum termasuk ongkos kirim. Ongkos kirim dihitung sesuai tarif jasa kirim saat pemesanan.</p>
+                </div>
+
+                <div class="mt-6">
                     <a href="https://wa.me/6280000000000?text=Halo%20Mandiri%20Laras%20Production%2C%20saya%20tertarik%20dengan%20Set%20Angklung%20Standar%2018%20Nada.%20Apakah%20bisa%20dipesan%3F" target="_blank" rel="noopener" class="btn btn-ink w-full !py-4 text-base"><svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Pesan lewat WhatsApp <svg class="w-4 h-4 arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a>
                     <p class="mt-3 text-xs text-muted leading-relaxed">Tombol ini membuka WhatsApp dengan pesan berisi nama produk. Percakapan berlangsung di WhatsApp, website tidak menyimpan isi chat.</p>
                 </div>
@@ -210,6 +216,9 @@
         <div class="max-w-container-max mx-auto px-gutter py-5 flex flex-col sm:flex-row justify-between gap-2 font-mono text-[11px] tracking-wide text-muted">
             <p>&copy; 2026 Mandiri Laras Production</p>
             <p>Website dikembangkan oleh Laras Digital Studio</p>
+        </div>
+        <div class="max-w-container-max mx-auto px-gutter font-mono text-[11px] tracking-wide text-muted">
+            <p style="padding-bottom:1.5rem">Proyek KWU Kelompok 16, Informatika Unsoed. Nomor WhatsApp pada halaman ini masih contoh, dan sebagian foto produk masih menyusul.</p>
         </div>
     </div>
 </footer>
